@@ -2,8 +2,7 @@ import { useLayoutEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
-import eliseModel from "@/assets/models/elise_v2.glb.asset.json";
-import closetSceneModel from "@/assets/models/closet_scene.glb.asset.json";
+import { eliseModel, closetSceneModel } from "./assets";
 import { ROOM_SCALE } from "./sim/collision";
 import { CLOSET_CLIP_SECONDS, type Closet } from "./sim/closet";
 

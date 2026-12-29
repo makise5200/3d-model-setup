@@ -8,9 +8,9 @@
  },
  {
   "capability": "3d model assets",
-  "source": "GitHub itsk5200-commits/models. Rooms, elise_v2 and title_screen uploaded as they are; elise_v2_b, elise_v2_c and cashier with their textures converted to WebP; fridge_scene.glb and closet_scene.glb rebuilt from cut_01.glb and cut_02.glb (room parts the game already draws removed, Elise's unused textures removed); the three outfit pictures were not in either repository and were rendered again from the three Elise models",
+  "source": "GitHub itsk5200-commits/models. Rooms, elise_v2 and title_screen uploaded as they are; elise_v2_b, elise_v2_c and cashier with their textures converted to WebP; fridge_scene.glb and closet_scene.glb rebuilt from cut_01.glb and cut_02.glb (room parts the game already draws removed, Elise's unused textures removed); the three outfit pictures were not in either repository and were rendered again from the three Elise models. Later: elise_v2_c replaced by the user's newer file, and all assets moved from CDN storage into public/ so the repository is self-contained",
   "outcome": "migrate",
-  "status": "uploaded; not playtested (left to the user)",
+  "status": "in the repository under public/ (models, outfits, title); loaded from there",
   "next_action": "user playtest"
  },
  {

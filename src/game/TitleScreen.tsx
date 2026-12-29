@@ -2,8 +2,7 @@ import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState } from 
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
-import titleModel from "@/assets/models/title_screen.glb.asset.json";
-import titleLogo from "@/assets/title/elise_quest_title.webp.asset.json";
+import { titleModel, titleLogo } from "./assets";
 
 // The camera of the user's reference picture, worked out from its pixels (945 x 522).
 const SHOT = { width: 945, height: 522 };

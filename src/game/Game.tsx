@@ -5,20 +5,10 @@ import { Bloom, EffectComposer, N8AO, ToneMapping, Vignette } from "@react-three
 import { ToneMappingMode } from "postprocessing";
 import * as THREE from "three";
 import { clone as cloneSkinned } from "three/examples/jsm/utils/SkeletonUtils.js";
-import eliseModel from "@/assets/models/elise_v2.glb.asset.json";
-import eliseCasualModel from "@/assets/models/elise_v2_c.glb.asset.json";
-import eliseSwimsuitModel from "@/assets/models/elise_v2_b.glb.asset.json";
-import bedroomModel from "@/assets/models/bedroom.glb.asset.json";
-import livingRoomModel from "@/assets/models/living_room.glb.asset.json";
-import washroomModel from "@/assets/models/washroom.glb.asset.json";
-import storeModel from "@/assets/models/store.glb.asset.json";
-import cashierModel from "@/assets/models/cashier.glb.asset.json";
+import { eliseModel, eliseCasualModel, eliseSwimsuitModel, bedroomModel, livingRoomModel, washroomModel, storeModel, cashierModel, outfitPajamas, outfitSwimsuit, outfitCasual } from "./assets";
 import { addJiggleBones, stepJiggle } from "./jiggle";
 import { FridgeScene, frameFridgeScene } from "./FridgeScene";
 import { ClosetScene, frameClosetScene } from "./ClosetScene";
-import outfitPajamas from "@/assets/outfits/outfit_pajamas.webp.asset.json";
-import outfitSwimsuit from "@/assets/outfits/outfit_swimsuit.webp.asset.json";
-import outfitCasual from "@/assets/outfits/outfit_casual.webp.asset.json";
 import {
   CLOSET,
   OUTFITS,

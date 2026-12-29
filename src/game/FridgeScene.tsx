@@ -2,8 +2,7 @@ import { useLayoutEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
-import eliseModel from "@/assets/models/elise_v2.glb.asset.json";
-import fridgeSceneModel from "@/assets/models/fridge_scene.glb.asset.json";
+import { eliseModel, fridgeSceneModel } from "./assets";
 import { ROOM_SCALE } from "./sim/collision";
 import type { Story } from "./sim/story";
 
