@@ -1,0 +1,79 @@
+[
+ {
+  "capability": "code",
+  "source": "GitHub itsk5200-commits/3d-model-setup: TanStack Start + React Three Fiber game (single route /), rules in src/game/sim, vitest tests",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "3d model assets",
+  "source": "GitHub itsk5200-commits/models. Rooms, elise_v2 and title_screen uploaded as they are; elise_v2_b, elise_v2_c and cashier with their textures converted to WebP; fridge_scene.glb and closet_scene.glb rebuilt from cut_01.glb and cut_02.glb (room parts the game already draws removed, Elise's unused textures removed); the three outfit pictures were not in either repository and were rendered again from the three Elise models",
+  "outcome": "migrate",
+  "status": "uploaded; not playtested (left to the user)",
+  "next_action": "user playtest"
+ },
+ {
+  "capability": "schema",
+  "source": "none detected",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "records",
+  "source": "none detected",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "auth identities",
+  "source": "none detected",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "authorization",
+  "source": "none detected",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "external providers",
+  "source": "none detected; Google Fonts link only",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "public endpoints, callbacks, webhooks",
+  "source": "none",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "schedules",
+  "source": "none detected",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "secrets",
+  "source": "none required",
+  "outcome": "not applicable",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "verification",
+  "source": "build and unit tests; playtest left to the user at their request",
+  "outcome": "verify",
+  "status": "pending",
+  "next_action": "user playtest"
+ }
+]

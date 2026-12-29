@@ -1,4 +1,7 @@
-# Welcome to your Lovable project
+# Bedroom Wanderer
+
+A small 3D game: walk around a cosy bedroom as Elise with WASD.
+
 
 This project was built with [Lovable](https://lovable.dev).
 
