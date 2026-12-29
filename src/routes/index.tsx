@@ -7,9 +7,9 @@ export const Route = createFileRoute("/")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "Bedroom Walk" },
+      { title: "Elise Quest" },
       { name: "description", content: "Walk around a cosy bedroom as Elise in this small 3D game." },
-      { property: "og:title", content: "Bedroom Walk" },
+      { property: "og:title", content: "Elise Quest" },
       { property: "og:description", content: "Walk around a cosy bedroom as Elise in this small 3D game." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

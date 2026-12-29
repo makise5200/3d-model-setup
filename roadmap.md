@@ -12,5 +12,6 @@
 - [x] Opening the fridge plays "Elise opens the fridge" from the given camera angle, frozen at 3.4 s until the text is done
 - [x] After the closet's closing clip the screen fades to black, then clears with Elise in her new outfit
 - [x] Arriving in the store gives "Get some food" and "Pay at the cash register"; ramen at the light blue floor mark, then the cashier, then "Go back home"
-- [ ] Title screen with Play and Options; Options opens an empty box for now
+- [x] Title screen with Play and Options; Options opens an empty box for now
+- [x] The "Elise Quest" title image on the title screen
 - [ ] Interaction areas 0.25 wider

@@ -3,6 +3,7 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import titleModel from "@/assets/models/title_screen.glb.asset.json";
+import titleLogo from "@/assets/title/elise_quest_title.webp.asset.json";
 
 // The camera of the user's reference picture, worked out from its pixels (945 x 522).
 const SHOT = { width: 945, height: 522 };
@@ -100,6 +101,10 @@ export function TitleScreen({ onPlay }: { onPlay: () => void }) {
           </Suspense>
         </Canvas>
       </div>
+
+      <h1 className="pointer-events-none absolute top-[5%] left-[4%] w-[min(46vw,36rem)] portrait:left-1/2 portrait:w-[min(86vw,30rem)] portrait:-translate-x-1/2">
+        <img data-testid="title-logo" src={titleLogo.url} alt="Elise Quest" draggable={false} fetchPriority="high" className="block h-auto w-full" />
+      </h1>
 
       <div className="absolute bottom-[6%] left-[5%] flex flex-col gap-3 portrait:left-1/2 portrait:-translate-x-1/2">
         <button type="button" data-testid="play" onClick={onPlay} className={BUTTON}>
