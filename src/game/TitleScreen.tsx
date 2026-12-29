@@ -16,6 +16,8 @@ const CAMERA_FOV = 45.26; // of the full frame
 /** Elise's right side in the picture: a narrow screen slides sideways to keep her in view. */
 const ELISE_RIGHT = 720;
 
+const GAME_VERSION = "v1.0.6";
+
 useGLTF.preload(titleModel.url);
 
 /** Fills the screen with the reference picture's view, cropping the edges rather than changing the angle. */
@@ -102,9 +104,14 @@ export function TitleScreen({ onPlay }: { onPlay: () => void }) {
         </Canvas>
       </div>
 
-      <h1 className="pointer-events-none absolute top-[5%] left-[4%] w-[min(46vw,36rem)] portrait:left-1/2 portrait:w-[min(86vw,30rem)] portrait:-translate-x-1/2">
-        <img data-testid="title-logo" src={titleLogo.url} alt="Elise Quest" draggable={false} fetchPriority="high" className="block h-auto w-full" />
-      </h1>
+      <div className="pointer-events-none absolute top-[5%] left-[4%] w-[min(46vw,36rem)] portrait:left-1/2 portrait:w-[min(86vw,30rem)] portrait:-translate-x-1/2">
+        <h1>
+          <img data-testid="title-logo" src={titleLogo.url} alt="Elise Quest" draggable={false} fetchPriority="high" className="block h-auto w-full" />
+        </h1>
+        <p data-testid="title-version" className="-mt-1 pr-[4%] text-right text-sm font-bold text-dialogue-accent">
+          {GAME_VERSION}
+        </p>
+      </div>
 
       <div className="absolute bottom-[6%] left-[5%] flex flex-col gap-3 portrait:left-1/2 portrait:-translate-x-1/2">
         <button type="button" data-testid="play" onClick={onPlay} className={BUTTON}>
